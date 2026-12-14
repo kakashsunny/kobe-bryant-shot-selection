@@ -135,7 +135,13 @@ pip install -r requirements.txt
 jupyter notebook
 ```
 
-Place the project's `data.csv` in a `Data/` folder, open `PRCP-1008-NBA-Shot-Selection_v2.ipynb` and run all cells (about 10 minutes). The output is `shot_predictions.csv`, with a make probability and predicted flag for each of the 5,000 unlabelled shots.
+Download the [dataset ZIP](https://d3ilbtxij3aepc.cloudfront.net/projects/CDS-Capstone-Projects/PRCP-1008-NBAShotSelection.zip), place `data.csv` in a `Data/` folder, then open `PRCP-1008-NBA-Shot-Selection_v2.ipynb` and run all cells (about 10 minutes). The output is `shot_predictions.csv`, with a make probability and predicted flag for each of the 5,000 unlabelled shots.
+
+## 📂 Data
+
+* Kobe Bryant shot records: 30,697 shots from 1996 to 2016, 25 columns
+* 25,697 labelled shots (used for training and testing) and 5,000 unlabelled shots (scored by the model)
+* Source: project dataset provided with the PRCP-1008 brief (link in Quick Start)
 
 ## ⚠️ Limitations
 
